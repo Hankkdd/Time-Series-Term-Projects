@@ -1,0 +1,25 @@
+Q3: ARIMA(2, 1, 0) Model Summary:
+                               SARIMAX Results
+==============================================================================
+Dep. Variable:                    GDP   No. Observations:                  316
+Model:                 ARIMA(2, 1, 0)   Log Likelihood               -2095.805
+Date:                Thu, 26 Mar 2026   AIC                           4197.610
+Time:                        14:48:45   BIC                           4208.867
+Sample:                             0   HQIC                          4202.107
+                                - 316
+Covariance Type:                  opg
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+ar.L1          0.2317      0.013     17.679      0.000       0.206       0.257
+ar.L2          0.3771      0.030     12.644      0.000       0.319       0.436
+sigma2      3.537e+04    719.432     49.170      0.000     3.4e+04    3.68e+04
+===================================================================================
+Ljung-Box (L1) (Q):                   8.09   Jarque-Bera (JB):            124982.10
+Prob(Q):                              0.00   Prob(JB):                         0.00
+Heteroskedasticity (H):            1237.10   Skew:                             2.22
+Prob(H) (two-sided):                  0.00   Kurtosis:                       100.48
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
